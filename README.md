@@ -2,8 +2,8 @@
 
 <img src="https://readme-typing-svg.herokuapp.com/?lines=B.Tech+CSE+Student;DSA+%7C+AI%2FML+Developer;Full+Stack+Developer;Open+Source+Contributor&center=true&width=500&height=45">
 
-🎓 **B.Tech CSE | 3rd Year**
-💻 **DSA • AI/ML • Full-Stack Developer**
+🎓 **B.Tech CSE | Final Year**
+💻 **DSA in c++ • AI/ML • Full-Stack Developer**
 🚀 Building **AI/ML and Modern Web Applications**
 🤝 Open Source Contributor
 
